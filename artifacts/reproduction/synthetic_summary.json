@@ -1,0 +1,72 @@
+{
+  "scope": "Controlled toy geometry probes; not real-data accuracy, not detection mAP",
+  "protocol": "4 shapes x 4 conditions x seeds 0..7; 192x192 RGB; loose GT-derived input HBBs",
+  "ground_truth": "Exactly generated binary object masks; NO pretrained detector is involved",
+  "figure_selection": "ellipse, seed 0, for every condition (fixed before running)",
+  "config": {
+    "canny_low": 100,
+    "canny_high": 200,
+    "band_width": 2,
+    "step_r": 1.0,
+    "extra_margin": 5.0,
+    "start_mode": "full",
+    "near_distance": 10.0
+  },
+  "groups": {
+    "all": {
+      "n": 128,
+      "hbb_iou_before": 0.3790182122836428,
+      "sampled_iou_before": 0.43203375289957713,
+      "polygon_iou_after": 0.6362109832232925,
+      "hbb_iou_after": 0.4379268667097642,
+      "improved_vs_input_hbb": 128,
+      "degraded_vs_input_hbb": 0,
+      "improved_vs_sampled_polygon": 95,
+      "degraded_vs_sampled_polygon": 1
+    },
+    "clean": {
+      "n": 32,
+      "hbb_iou_before": 0.3790182122836428,
+      "sampled_iou_before": 0.43203375289957713,
+      "polygon_iou_after": 0.8330863267122138,
+      "hbb_iou_after": 0.5492739306212806,
+      "improved_vs_input_hbb": 32,
+      "degraded_vs_input_hbb": 0,
+      "improved_vs_sampled_polygon": 32,
+      "degraded_vs_sampled_polygon": 0
+    },
+    "clutter": {
+      "n": 32,
+      "hbb_iou_before": 0.3790182122836428,
+      "sampled_iou_before": 0.43203375289957713,
+      "polygon_iou_after": 0.5478134470152406,
+      "hbb_iou_after": 0.3699769991671138,
+      "improved_vs_input_hbb": 32,
+      "degraded_vs_input_hbb": 0,
+      "improved_vs_sampled_polygon": 31,
+      "degraded_vs_sampled_polygon": 1
+    },
+    "low_contrast": {
+      "n": 32,
+      "hbb_iou_before": 0.3790182122836428,
+      "sampled_iou_before": 0.43203375289957713,
+      "polygon_iou_after": 0.43203375289957713,
+      "hbb_iou_after": 0.3790182122836428,
+      "improved_vs_input_hbb": 32,
+      "degraded_vs_input_hbb": 0,
+      "improved_vs_sampled_polygon": 0,
+      "degraded_vs_sampled_polygon": 0
+    },
+    "missing_boundary": {
+      "n": 32,
+      "hbb_iou_before": 0.3790182122836428,
+      "sampled_iou_before": 0.43203375289957713,
+      "polygon_iou_after": 0.7319104062661386,
+      "hbb_iou_after": 0.45343832476701984,
+      "improved_vs_input_hbb": 32,
+      "degraded_vs_input_hbb": 0,
+      "improved_vs_sampled_polygon": 32,
+      "degraded_vs_sampled_polygon": 0
+    }
+  }
+}

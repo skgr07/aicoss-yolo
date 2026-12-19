@@ -1,0 +1,46 @@
+{
+  "scope": "Actual image and YOLO inference; unlabeled qualitative geometry demo",
+  "accuracy_claim": "No mask GT or before/after mAP; point movement is not accuracy improvement",
+  "detector": "yolo11n-obb.pt",
+  "historical_coss_weights": false,
+  "obb_to_enclosing_hbb": true,
+  "original_detections": 10,
+  "baseline_nms_kept": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "refined_nms_kept": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "geometry_nms_threshold": 0.5,
+  "moved_points": 118,
+  "total_boundary_points": 120,
+  "mean_displacement_px": 17.67254066467285,
+  "config": {
+    "canny_low": 100,
+    "canny_high": 200,
+    "band_width": 2,
+    "step_r": 1.0,
+    "extra_margin": 5.0,
+    "start_mode": "full",
+    "near_distance": 10.0
+  },
+  "detail_selection": "highest confidence detection"
+}

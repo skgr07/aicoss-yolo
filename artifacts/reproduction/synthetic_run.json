@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-12-19T11:07:45.993011+00:00",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "opencv-python": "5.1.0.95",
+      "matplotlib": "3.10.9",
+      "Pillow": "12.2.0",
+      "torch": "2.14.0",
+      "torchvision": "0.29.2",
+      "ultralytics": "8.4.249"
+    }
+  },
+  "elapsed_seconds_including_figures": 7.296723800012842,
+  "config": {
+    "canny_low": 100,
+    "canny_high": 200,
+    "band_width": 2,
+    "step_r": 1.0,
+    "extra_margin": 5.0,
+    "start_mode": "full",
+    "near_distance": 10.0
+  },
+  "total_cases": 128
+}

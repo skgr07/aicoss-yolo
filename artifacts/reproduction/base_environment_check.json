@@ -1,0 +1,7 @@
+{
+  "minimal_environment": true,
+  "torch_available": false,
+  "ultralytics_available": false,
+  "cached_geometry_identical": true,
+  "unit_tests_passed": 8
+}

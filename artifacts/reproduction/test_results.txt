@@ -1,0 +1,13 @@
+test_empty_detection_batch (test_refinement.RefinerTests.test_empty_detection_batch) ... ok
+test_invalid_steps_and_boxes_are_rejected (test_refinement.RefinerTests.test_invalid_steps_and_boxes_are_rejected) ... ok
+test_last_edge_not_strongest_edge (test_refinement.RefinerTests.test_last_edge_not_strongest_edge) ... ok
+test_mask_overlap_known_value (test_refinement.RefinerTests.test_mask_overlap_known_value) ... ok
+test_nms_keeps_other_classes (test_refinement.RefinerTests.test_nms_keeps_other_classes) ... ok
+test_no_edges_preserves_points_and_box (test_refinement.RefinerTests.test_no_edges_preserves_points_and_box) ... ok
+test_output_is_clipped_at_image_border (test_refinement.RefinerTests.test_output_is_clipped_at_image_border) ... ok
+test_parity_with_original_notebook_function (test_refinement.RefinerTests.test_parity_with_original_notebook_function) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.725s
+
+OK

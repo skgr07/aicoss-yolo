@@ -1,0 +1,19 @@
+{
+  "source_notebook": "yolo11_bbnfrez_NMSdisabled_exp.ipynb",
+  "notebook_sha256": "760dae63b7dcd53a517a34ff865b82425a1333bd49a4e61795017558dee21005",
+  "cell_index_zero_based": 11,
+  "cell_sha256": "49e85c69c20817a4389f3b11efb1b46c4f38645a2d2a739d4c645761913ecb2d",
+  "original_execution_count": 28,
+  "functions": [
+    "bbox_to_corners_center",
+    "corners_to_12pts",
+    "refine_points_far_edge_with_band",
+    "sort_points_around_center"
+  ],
+  "original_cell_outputs": [
+    "Raw boxes (before refinement): 500",
+    "Final boxes after NMS: 189"
+  ],
+  "historical_outputs_are_not_rerun_results": true,
+  "historical_detector": "YOLO11n finetuned on VisDrone; original weights unavailable locally"
+}

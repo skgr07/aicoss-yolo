@@ -1,0 +1,15 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+*.pt
+*.pth
+data/
+datasets/
+runs/
+dist/
+build/
+artifacts/local-*/

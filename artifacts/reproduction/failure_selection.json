@@ -1,0 +1,13 @@
+{
+  "selection": "Minimum after-minus-sampled-polygon IoU across all 128 fixed probes",
+  "case": {
+    "shape": "rotated_rectangle",
+    "condition": "clutter",
+    "seed": "1",
+    "hbb_iou_before": "0.6553386060306475",
+    "sampled_iou_before": "0.7211994421199442",
+    "polygon_iou_after": "0.71754114502743",
+    "hbb_iou_after": "0.5627122241086587",
+    "mean_point_displacement_px": "4.59265661239624"
+  }
+}

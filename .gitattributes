@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+# Preserve the original notebook function bodies, including trailing spaces.
+archive/notebook_refinement.py whitespace=-blank-at-eol
